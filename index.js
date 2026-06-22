@@ -70,29 +70,38 @@
 
 //exo4.1
 
-const tab = [['Nom', 'Age'], ['Alice', 25],
-['Bob', 30], ['lola', 45], ['luc', 45]];
+// const tab = [['Nom', 'Age'], ['Alice', 25],
+// ['Bob', 30], ['lola', 45], ['luc', 45],['Anita', 24],];
 
-const tableau = document.createElement('table');
+// const tableau = document.createElement('table');
 
-tab.forEach((element,i)=>{
-    const tr = document.createElement('tr');
-    element.forEach((elem1)=>{
-        if(i === 0){
-            const th = document.createElement('th');
-            th.textContent = elem1;
-            tr.appendChild(th);
-            th.style.border = 'solid';
-        } else {
-            const td = document.createElement('td');
-            td.textContent = elem1;
-            tr.appendChild(td);
-            td.style.border = 'solid';
-        }
-    });
-    tableau.appendChild(tr);
-});
+// tab.forEach((element,i)=>{
+//     const tr = document.createElement('tr');
+//     element.forEach((elem1)=>{
+//         if(i === 0){
+//             const th = document.createElement('th');
+//             th.textContent = elem1;
+//             tr.appendChild(th);
+//             th.style.border = 'solid';
+//         } else {
+//             const td = document.createElement('td');
+//             td.textContent = elem1;
+//             tr.appendChild(td);
+//             td.style.border = 'solid';
+//         }
+//     });
+//     tableau.appendChild(tr);
+// });
 
+// tableau.style.border = 'solid';
+// document.body.appendChild(tableau);
+const tab = document.querySelector('table');
+const nom = document.createElement('td');
+nom.textContent = "aba";
+const age = document.createElement('td');
+age.textContent = "30";
+const tr = document.createElement('tr');
+tr.appendChild(nom);
+tr.appendChild(age);
+tab.appendChild(tr);
 
-tableau.style.border = 'solid';
-document.body.appendChild(tableau);
